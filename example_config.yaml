@@ -1,0 +1,41 @@
+# Example YAML configuration file
+# This demonstrates various YAML features
+
+# Simple key-value pairs
+name: My Application
+version: 1.2.3
+debug: true
+max_iterations: 1000
+
+# Nested structures
+database:
+  host: localhost
+  port: 5432
+  username: admin
+  password: secret123
+
+# Lists/Arrays
+features:
+  - authentication
+  - logging
+  - caching
+  - monitoring
+
+# Numeric arrays
+coordinates:
+  - 1.5
+  - 2.7
+  - 3.9
+
+# Mixed nested structure
+server:
+  hostname: example.com
+  ports:
+    - 80
+    - 443
+    - 8080
+  ssl_enabled: true
+
+# Comments and empty values
+description: This is a sample configuration
+notes: null
